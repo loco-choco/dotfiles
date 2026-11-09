@@ -34,8 +34,8 @@ in
   programs.limine.settings = {
     wallpaper = [
       (pkgs.fetchurl {
-        url = "https://wallpapercave.com/wp/wp11395102.png";
-        hash = "sha256-sqiwKUoVlkHA2CNnWhaHrtUlsM4BX98CvmBjz652pus=";
+        url = "https://i.gjcdn.net/public-data/games/14/227/930477/screenshots/screenshot0-f3nierpb.png";
+        hash = "sha256-xJYUrUjKeHUFu1Pd51QbgO/kErxAXCcHgzxoKl/EA8k=";
       })
     ];
 	 wallpaper_style = "centered";

@@ -40,7 +40,8 @@ in {
 	   	## HJEM Module 
 	   	hjem.finixModules.default
 	   	## Base Laptop Profile
-	   	community-modules.nixosModules.laptop
+	   	# community-modules.nixosModules.laptop
+			./profiles/laptop.nix
 	   	## Actual machine configuration
 	   	./machines/cabure/configuration.nix
 	  	];
@@ -51,7 +52,8 @@ in {
 	   	## HJEM Module 
 	   	hjem.finixModules.default
 	   	## Base Laptop Profile
-	   	community-modules.nixosModules.laptop
+	   	# community-modules.nixosModules.laptop
+			./profiles/laptop.nix
 	   	## Actual machine configuration
 	   	./machines/harpia/configuration.nix
 	  	];
