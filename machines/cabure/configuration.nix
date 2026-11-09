@@ -38,7 +38,7 @@ in
         hash = "sha256-xJYUrUjKeHUFu1Pd51QbgO/kErxAXCcHgzxoKl/EA8k=";
       })
     ];
-	 wallpaper_style = "centered";
+	 #wallpaper_style = "centered";
   };
   ## Hardware Specifics Configuration ##
   ### Device Management
