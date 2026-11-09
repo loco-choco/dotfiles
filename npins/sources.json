@@ -22,10 +22,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "a743669d9b54455c964377d21c517f8174e542c8",
-      "url": "https://github.com/finix-community/finix/archive/a743669d9b54455c964377d21c517f8174e542c8.tar.gz",
-      "hash": "sha256-Uv6x0Ey3J0LS2uBxaQsr3tiTgkzf8z/5vljN/XLe8Ik=",
-      "frozen": true
+      "revision": "5c208948fb84f3576c725ff62ecba4cccc92c6eb",
+      "url": "https://github.com/finix-community/finix/archive/5c208948fb84f3576c725ff62ecba4cccc92c6eb.tar.gz",
+      "hash": "sha256-GbIqbj8Cbq4q9+L92C859AhlTuNnruOadsuv95oiCYI="
     },
     "hjem": {
       "type": "Git",
