@@ -9,9 +9,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "a37b714f32ea83cbda2cba6e369dbfb08790418f",
-      "url": "https://github.com/finix-community/community-modules/archive/a37b714f32ea83cbda2cba6e369dbfb08790418f.tar.gz",
-      "hash": "sha256-Dhow+/xyA81KV0DO/p37VcaZH7x9C0NfSNj28tFHfjc="
+      "revision": "db914ad5e5b1a83ae393d484e2344908a6404ba2",
+      "url": "https://github.com/finix-community/community-modules/archive/db914ad5e5b1a83ae393d484e2344908a6404ba2.tar.gz",
+      "hash": "sha256-XO4j78hJpZe8bm9m2GSXTViFCq+LIMrgffOhRDnVogI="
     },
     "finix": {
       "type": "Git",
@@ -36,9 +36,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "8408642aa3035135fa6d70269dc93e0814e2a4f6",
-      "url": "https://github.com/feel-co/hjem/archive/8408642aa3035135fa6d70269dc93e0814e2a4f6.tar.gz",
-      "hash": "sha256-hmlUXxCk6On7Hrop/TyS3//dgI2BLvaN4TEsOq1ma+Y="
+      "revision": "28cec3017cc94842f919f8f294c8b7136216b79b",
+      "url": "https://github.com/feel-co/hjem/archive/28cec3017cc94842f919f8f294c8b7136216b79b.tar.gz",
+      "hash": "sha256-tttNqwFIXsClznNv3uEltACsfBm8xIDo9bPl+BHqYZc="
     },
     "nh": {
       "type": "GitRelease",
@@ -60,8 +60,8 @@
       "type": "Channel",
       "name": "nixpkgs-unstable",
       "artifact": "nixexprs.tar.xz",
-      "url": "https://releases.nixos.org/nixpkgs/nixpkgs-26.11pre1106677.5c9de89ec55b/nixexprs.tar.xz",
-      "hash": "sha256-TmjnoezEMTuSmEjtCa9gTaK6hLOFJv+ZvIDCu5s9vec="
+      "url": "https://releases.nixos.org/nixpkgs/nixpkgs-26.11pre1109744.4fe25e12eb9f/nixexprs.tar.xz",
+      "hash": "sha256-4/Yzr1fWTh/zBAR1tR84ZQ1Zhmor8AXwgD4AS7sPn60="
     }
   },
   "version": 8
