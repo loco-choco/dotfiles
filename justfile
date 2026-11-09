@@ -21,7 +21,7 @@ update:
 
 clean:
   @echo 'Cleaning System'
-  sudo nix-collect-garbage
+  sudo nix-collect-garbage -d
 
 format:
   @echo 'Formating Tree'
