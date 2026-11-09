@@ -145,7 +145,7 @@ in
   environment.systemPackages = with pkgs; [
     ## Browser
     firefox
-	 ungoogled-chromium
+	 #ungoogled-chromium
     thunderbird
     ## Maps
     comaps
