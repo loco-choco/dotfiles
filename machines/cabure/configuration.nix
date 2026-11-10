@@ -17,6 +17,7 @@ in
     modules.hyprland
     modules.ly
     modules.xwayland-satellite
+	 modules.docker
 
     ./hardware-configuration.nix
   ];
