@@ -107,7 +107,7 @@ in
     locochoco = {
       isNormalUser = lib.mkDefault true;
       extraGroups = [ 
-        "video" "audio" "render" "input" "uinput" "plugdev" 
+        "video" "audio" "render" "input" "uinput" "plugdev" "docker"
     	  "wheel" config.services.seatd.group 
       ]; ## render - use gpu guy 
       shell = pkgs.nushell;
@@ -140,6 +140,9 @@ in
       };
     };
   };
+
+  ## Docker
+  services.docker.enable = true;
 
   ## Packages ##
   environment.systemPackages = with pkgs; [
