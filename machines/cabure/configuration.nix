@@ -17,7 +17,6 @@ in
     modules.hyprland
     modules.ly
     modules.xwayland-satellite
-	 modules.docker
 
     ./hardware-configuration.nix
   ];
@@ -108,7 +107,7 @@ in
     locochoco = {
       isNormalUser = lib.mkDefault true;
       extraGroups = [ 
-        "video" "audio" "render" "input" "uinput" "plugdev" "docker"
+        "video" "audio" "render" "input" "uinput" "plugdev"
     	  "wheel" config.services.seatd.group 
       ]; ## render - use gpu guy 
       shell = pkgs.nushell;
@@ -141,9 +140,6 @@ in
       };
     };
   };
-
-  ## Docker
-  services.docker.enable = true;
 
   ## Packages ##
   environment.systemPackages = with pkgs; [
