@@ -177,6 +177,7 @@ in
     jujutsu
     npins
     neovim
+	 emacs
     timg
     numbat
 	 ffmpeg
