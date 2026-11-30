@@ -184,6 +184,9 @@ in
     mpv
 	 typst
 	 libreoffice
+	 hunspell
+	 hunspellDicts.uk_UA
+	 hunspellDicts.pt_BR
     kdePackages.kompare
     gpu-screen-recorder
     btop
